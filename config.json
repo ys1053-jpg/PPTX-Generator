@@ -4,7 +4,7 @@
   "description": "Fills a PowerPoint (.pptx) template with one record's data. Type {field_name} anywhere in the slides; it is replaced with that field's value (choice fields show their labels).",
   "framework-version": 14,
   "authors": [
-    { "name": "TODO: your name", "email": "TODO@georgetown.edu", "institution": "Georgetown University" }
+    { "name": "Yaiomy Santiago", "email": "ys1053@georgetown.edu", "institution": "Georgetown University" }
   ],
   "links": {
     "project": [
