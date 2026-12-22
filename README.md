@@ -1,15 +1,15 @@
 # PowerPoint Generator (REDCap external module) — v0.1.0, draft
 
-Fills a PowerPoint template with one record's data, like the DOCX Generator does for Word.
+Fills a PowerPoint template with one REDCap record's data.
 
 **Status: draft, not yet tested inside REDCap.** The template-filling code (`PptxFiller.php`)
 has been tested on its own. The REDCap side (`PptxGenerator.php`, `generate.php`) needs testing
 on a development REDCap server and review by your REDCap administrators before production use.
 
 ## Making a template
-1. In PowerPoint, type field names in curly braces wherever data should go, e.g. `{ptfnamescp}`.
+1. In PowerPoint, type field names in curly braces wherever data should go.
    Works in text boxes, titles, tables and speaker notes.
-2. Choice fields (radio, dropdown, yes/no) print their labels, e.g. "Now & Yearly".
+2. Choice fields (radio, dropdown, yes/no) print their labels.
    Checkbox fields print the checked options joined with commas.
 3. A blank field prints nothing. A name that is not a field in the project is left as typed,
    which makes typos easy to spot.
